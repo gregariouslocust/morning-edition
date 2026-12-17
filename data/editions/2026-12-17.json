@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T05:05:00Z",
+  "readMinutes": 5,
+  "lead": {
+    "kicker": "Middle East",
+    "title": "Iran says it is moving to break the US naval blockade",
+    "summary": "Tehran says steps to neutralise the American blockade of its ports are already under way, raising the risk of a direct clash at sea. Washington is betting that economic pressure works better than this year's military campaign; US officials have said Iran's oil revenue could dry up by the end of December if the blockade holds.",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/"
+  },
+  "hits": [
+    {"title": "Houthi attacks widen.", "text": "A strike on a power plant in southern Saudi Arabia caused a limited outage, and a rights group says attacks in Yemen's Taiz killed or injured 161 civilians in five days.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/"},
+    {"title": "Car ban passes the Senate.", "text": "US senators approved barring vehicles from China, Russia and Iran.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/"},
+    {"title": "Duterte verdict looms.", "text": "Philippine Vice President Sara Duterte faces an impeachment verdict that could end her presidential ambitions.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/"},
+    {"title": "Ebola keeps spreading in Congo.", "text": "Confirmed cases have passed 13,000, with 6,495 deaths, as fighting hampers the response.", "source": "Reuters", "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"},
+    {"title": "A strong El Niño is coming.", "text": "US forecasters expect strong-to-very-strong conditions through January–March; El Niño rains have already caused deadly floods in coastal Ecuador.", "source": "Reuters", "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"}
+  ],
+  "sections": [
+    {"id": "world", "name": "World", "items": [
+      {"where": "Miami", "title": "Trump's G20 ends with the divisions on full display", "summary": "Putin joined by video while Zelenskiy wasn't invited, and Western leaders used the two days to put the blame for the war squarely on Moscow. Ukraine, AI and energy security dominated the final session, with little common ground on trade.", "source": "Kyiv Independent", "url": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"},
+      {"where": "Brussels", "title": "EU leaders clear Ukraine's next step toward membership", "summary": "European leaders agreed Kyiv can advance its accession bid and rallied behind Zelenskiy after his G20 snub.", "source": "Reuters via US News", "url": "https://www.usnews.com/news/world"},
+      {"where": "Baghdad", "title": "Iraq orders three militia brigades to disband", "summary": "Prime Minister al-Zaidi ordered three brigades linked to Kataib Hezbollah to stand down.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/"},
+      {"where": "Israel · catch-up", "title": "Eisenkot settles in as prime minister", "summary": "The former army chief took office after a 58–50 Knesset vote ended Netanyahu's tenure. His minority government is fragile, and Netanyahu, now opposition leader, has vowed to bring it down.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"},
+      {"where": "Serbia", "title": "Factory blast toll reaches 14", "summary": "Explosions at the Prva Iskra explosives plant near Belgrade injured more than 1,700 people and flattened much of the town of Baric, prompting three days of national mourning.", "source": "Kuwait Times / AFP", "url": "https://kuwaittimes.com/article/55515/world/serbia-factory-blast-toll-rises-to-14-as-nation-mourns/"}
+    ]},
+    {"id": "business", "name": "Business & markets", "items": [
+      {"where": "Wall Street", "title": "Stocks bounce back after the Dow erased its 2026 gains", "summary": "Tuesday's slide, driven by hotter-than-expected wholesale inflation and bets on a January Fed rate hike, pushed the Dow below where it started the year. Tech led a rebound on Wednesday.", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"},
+      {"where": "Energy", "title": "Japan's oil bill hits a record in yen", "summary": "November import costs set a new high as the Iran war keeps crude expensive.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/"}
+    ]},
+    {"id": "tech", "name": "Tech & science", "items": [
+      {"where": "Chips", "title": "Apple and Micron strike a US memory-chip deal", "summary": "The $8.5 billion pact to build memory in the US sent Micron up nearly 8% and lifted other chipmakers. Memory has been scarce and expensive all year as AI data centres soak up supply.", "source": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"}
+    ]},
+    {"id": "entertainment", "name": "Entertainment", "items": [
+      {"where": "Box office", "title": "'Dunesday' arrives Thursday night", "summary": "Avengers: Doomsday and Dune: Part Three open head to head, and theaters are bracing for one of the biggest moviegoing weekends ever. Forecasts put Doomsday at $370–400 million domestically and Dune at $85–100 million, with Dune keeping IMAX screens to itself.", "source": "Boxoffice Pro", "url": "https://www.boxofficepro.com/?p=46736"},
+      {"where": "Awards", "title": "Golden Globes race: 'The Odyssey' leads with nine nods", "summary": "Christopher Nolan's epic tops the film field, and 'Beef' leads TV with five. Nikki Glaser hosts again on January 10, and Sylvester Stallone receives the Cecil B. DeMille Award.", "source": "ABC News", "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"},
+      {"where": "TV", "title": "Pacino, Burnett and Samuel L. Jackson join Globes special", "summary": "They're among the presenters and guests for a Golden Globes special honoring Melissa McCarthy and Sylvester Stallone.", "source": "Deadline", "url": "https://deadline.com/page/12/"},
+      {"where": "Film", "title": "Tom Holland's Fred Astaire biopic is delayed", "summary": "Sony has pushed back the start of production on the film.", "source": "Deadline", "url": "https://deadline.com/page/2/"}
+    ]},
+    {"id": "sports", "name": "Sports", "items": [
+      {"where": "Soccer · Qatar", "title": "PSG retain the Intercontinental Cup", "summary": "Ferran Torres and late substitute Quentin Ndjantou scored in a 2–0 win over South Africa's Mamelodi Sundowns, who held out until just before half-time.", "source": "ESPN", "url": "https://www.espn.co.uk/espn/story/_/id/50796767/paris-saint-germain-vs-mamelodi-sundowns-psg-win-intercontinental-cup-strong-downs-defence-happened"},
+      {"where": "Cricket · Goa", "title": "Pathirana sets an IPL auction record", "summary": "Mumbai Indians paid Rs 28 crore for the Sri Lankan quick, an all-time auction high, while Kolkata won a bidding war with Bengaluru for Ben Stokes at Rs 14 crore.", "source": "The Federal", "url": "https://thefederal.com/sports/cricket/ipl-2027-auction-full-list-players-sold-266347"}
+    ]}
+  ],
+  "radar": [
+    {"when": "Thu, Dec 17 (night)", "what": "Avengers: Doomsday and Dune: Part Three begin showings; official opening Friday."},
+    {"when": "Fri, Dec 25", "what": "Christmas Day releases: Werwulf, The Angry Birds Movie 3, Jumanji: Open World and Mr. Irrelevant."},
+    {"when": "Sun, Jan 10", "what": "Golden Globes on CBS and Paramount+. The US–China tariff truce also expires that day."},
+    {"when": "January", "what": "Next Fed decision, with markets weighing the chance of a rate hike."}
+  ]
+}

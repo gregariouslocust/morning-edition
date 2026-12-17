@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Edition</title>
+<meta name="description" content="A daily briefing of world news, business, tech, entertainment and sports, ready every morning by 6 AM Eastern.">
+<meta property="og:title" content="Morning Edition">
+<meta property="og:description" content="Today's world news, business, tech, entertainment and sports in one five-minute read. New every morning by 6 AM Eastern.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gregariouslocust.github.io/morning-edition/">
+<meta property="og:image" content="https://gregariouslocust.github.io/morning-edition/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff5b2e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Morning Edition" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#f2f0ec);--muted:light-dark(#5b5b5b,#a7a7ac);--rule:light-dark(#e7e4de,#2b2c31);--sun:light-dark(#ff5b2e,#e8502a);--onsun:#170b06;--cobalt:light-dark(#1f3bd6,#2a45e0);--gold:#ffd23f;--card:light-dark(#f6f5f2,#1a1b1f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;line-height:1.08;margin:0;font-weight:600}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.band{background:var(--sun);color:var(--onsun)}
+.band .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:center;padding-top:22px;padding-bottom:34px}
+.top{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;justify-content:space-between;border-bottom:2px solid var(--onsun);padding-bottom:12px}
+.brand{font:700 clamp(30px,4.4vw,46px)/1 Newsreader,Georgia,serif;letter-spacing:-.01em;margin:0}
+.dateline{font-size:15px;font-weight:500}
+.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tools select,.listen{min-height:44px;border:2px solid var(--onsun);background:transparent;color:var(--onsun);border-radius:999px;padding:0 16px;font-size:16px;font-weight:600;cursor:pointer}
+.tools select{background:var(--sun)}
+.listen{background:var(--onsun);color:var(--sun);display:inline-flex;align-items:center;gap:8px}
+.listen[hidden]{display:none}
+.kicker{font-size:14px;font-weight:600;margin:0 0 10px}
+.lead h2{font-size:clamp(32px,4.6vw,52px);letter-spacing:-.015em;font-weight:700}
+.lead p{font-size:18px;max-width:62ch;margin:14px 0 12px}
+.src{font-size:14px;font-weight:600;text-decoration-thickness:1px;text-underline-offset:3px}
+.art svg{width:100%;height:auto;display:block}
+.sunup{animation:rise 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{transform:translateY(40px)}to{transform:none}}
+@media(max-width:760px){.band .wrap{grid-template-columns:minmax(0,1fr);gap:14px}.art{order:-1;grid-row:2;max-width:240px}.top{grid-row:1}}
+</style>
+<header class="band">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1 class="brand">Morning Edition</h1>
+        <div class="dateline" id="dateline">Your daily world briefing</div>
+      </div>
+      <div class="tools">
+        <button class="listen" id="listen" hidden aria-pressed="false"><span aria-hidden="true">▶</span><span id="listenLabel">Listen</span></button>
+        <label><span class="vh">Choose edition</span><select id="pick"></select></label>
+      </div>
+    </div>
+    <div class="lead" id="lead">
+      <p class="kicker">Top story</p>
+      <h2>Fetching this morning's edition…</h2>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 420 300">
+        <defs><clipPath id="sky"><rect x="0" y="0" width="420" height="214"/></clipPath></defs>
+        <g clip-path="url(#sky)">
+          <g class="sunup">
+            <g stroke="#170b06" stroke-width="5" stroke-linecap="round">
+              <line x1="210" y1="38" x2="210" y2="8"/><line x1="122" y1="68" x2="104" y2="44"/><line x1="298" y1="68" x2="316" y2="44"/>
+              <line x1="62" y1="138" x2="34" y2="124"/><line x1="358" y1="138" x2="386" y2="124"/>
+            </g>
+            <circle cx="210" cy="214" r="150" fill="#ffd23f" stroke="#170b06" stroke-width="5"/>
+            <g fill="none" stroke="#170b06" stroke-width="3">
+              <ellipse cx="210" cy="214" rx="56" ry="150"/><ellipse cx="210" cy="214" rx="108" ry="150"/>
+              <line x1="210" y1="64" x2="210" y2="214"/>
+              <path d="M84 134 Q210 114 336 134"/><path d="M68 174 Q210 156 352 174"/><path d="M116 96 Q210 82 304 96"/>
+            </g>
+          </g>
+        </g>
+        <line x1="0" y1="214" x2="420" y2="214" stroke="#170b06" stroke-width="5"/>
+        <g stroke="#170b06" stroke-width="5" stroke-linecap="round">
+          <line x1="110" y1="236" x2="310" y2="236"/><line x1="140" y1="256" x2="280" y2="256"/><line x1="172" y1="276" x2="248" y2="276"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.nav{border-bottom:1px solid var(--rule);background:var(--bg);z-index:5}
+.nav .wrap{display:flex;gap:6px;padding-top:8px;padding-bottom:8px;white-space:nowrap}
+.nav button{flex:none;min-height:44px;border:0;background:none;padding:0 14px;border-radius:999px;font-size:15px;font-weight:500;cursor:pointer;color:var(--muted)}
+.nav button:hover{color:var(--ink);background:var(--card)}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+</style>
+<nav class="nav" aria-label="Sections"><div class="wrap scroll" id="nav"></div></nav>
+
+<style>
+.hits{padding-top:40px;padding-bottom:8px}
+.hits h2,.sec h2,.radar h2{font-size:clamp(26px,3vw,34px);margin-bottom:18px}
+.hits ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 36px}
+.hits li{padding:14px 0;border-top:1px solid var(--rule);font-size:17px}
+.hits li b{font-weight:600}
+.hits li a{font-size:13px;color:var(--muted);margin-left:6px}
+</style>
+<main id="main">
+<section class="hits wrap" id="s-hits" hidden>
+  <h2>Quick hits</h2>
+  <ul id="hits"></ul>
+</section>
+
+<style>
+.sec{padding:40px 0}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px 40px}
+.item{border-top:2px solid var(--ink);padding-top:14px}
+.where{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 6px}
+.item h3{font-size:clamp(21px,2vw,24px);margin-bottom:8px}
+.item p{margin:0 0 10px}
+.item .src{color:var(--muted)}
+.sec.pop{background:var(--cobalt);color:#fff}
+.sec.pop .item{border-color:#fff}
+.sec.pop .where,.sec.pop .item .src{color:#dfe4ff}
+</style>
+<div id="sections"></div>
+
+<style>
+.radar{padding-top:40px;padding-bottom:48px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:16px;align-items:baseline;padding:12px 0;border-top:1px solid var(--rule)}
+.when{font-weight:600;color:var(--sun)}
+@media(max-width:560px){.steps li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="radar wrap" id="s-radar" hidden>
+  <h2>On the radar</h2>
+  <ul class="steps" id="radar"></ul>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
+footer .wrap{padding-top:24px;padding-bottom:40px;display:grid;gap:6px}
+footer p{margin:0;max-width:80ch}
+</style>
+<footer><div class="wrap">
+  <p>A fresh edition is written every morning by 6 AM Eastern from that day's reporting. Summaries are short and in our own words; open a source for the full story.</p>
+  <p>Want it every morning? Add the <a href="feed.xml">RSS feed</a> to any news reader app.</p>
+  <p id="stamp"></p>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>typeof u==='string'&&/^https:\/\//.test(u)?u:'';
+const link=(src,u)=>{const h=url(u);return src?(h?`<a class="src" href="${esc(h)}" target="_blank" rel="noopener">${esc(src)} ↗</a>`:`<span class="src">${esc(src)}</span>`):''};
+const parts=d=>String(d||'').split('-').map(Number);
+const asDate=d=>{const p=parts(d);return p.length===3&&!p.some(isNaN)?new Date(p[0],p[1]-1,p[2]):null};
+const longDate=d=>asDate(d)?.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric',year:'numeric'})||String(d||'');
+const shortDate=d=>asDate(d)?.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'})||String(d||'');
+const okDate=d=>/^\d{4}-\d{2}-\d{2}$/.test(d);
+let list=[],cur=null;
+const cache={};
+
+function status(msg){$('lead').innerHTML=`<p class="kicker">Morning Edition</p><h2>${esc(msg)}</h2>`}
+
+async function getJSON(path){
+  const r=await fetch(path,{cache:'no-cache'});
+  if(!r.ok)throw new Error(r.status);
+  return r.json();
+}
+
+async function show(date){
+  try{
+    const e=cache[date]||(cache[date]=await getJSON(`data/editions/${date}.json`));
+    render(e);
+  }catch(err){status("That edition couldn't be loaded. Try again in a moment.")}
+}
+
+function render(e){
+  cur=e;stopSpeech();
+  document.title=`Morning Edition · ${shortDate(e.date)}`;
+  $('dateline').textContent=longDate(e.date)+(e.readMinutes?` · ${e.readMinutes} min read`:'');
+  const L=e.lead||{};
+  $('lead').innerHTML=`<p class="kicker">${esc(L.kicker||'Top story')}</p><h2>${esc(L.title||'')}</h2><p>${esc(L.summary||'')}</p>${link(L.source,L.url)}`;
+  const hits=Array.isArray(e.hits)?e.hits:[];
+  $('s-hits').hidden=!hits.length;
+  $('hits').innerHTML=hits.map(h=>`<li><b>${esc(h.title)}</b> ${esc(h.text||'')}${url(h.url)?`<a href="${esc(url(h.url))}" target="_blank" rel="noopener">${esc(h.source||'Source')} ↗</a>`:''}</li>`).join('');
+  const sid=s=>'s-'+String(s.id||'').replace(/[^a-z0-9-]/gi,'');
+  const secs=(Array.isArray(e.sections)?e.sections:[]).filter(s=>Array.isArray(s.items)&&s.items.length);
+  $('sections').innerHTML=secs.map(s=>`<section class="sec${/entertain/i.test(s.name||s.id)?' pop':''}" id="${esc(sid(s))}"><div class="wrap"><h2>${esc(s.name)}</h2><div class="items">${s.items.map(i=>`<article class="item">${i.where?`<p class="where">${esc(i.where)}</p>`:''}<h3>${esc(i.title)}</h3><p>${esc(i.summary)}</p>${link(i.source,i.url)}</article>`).join('')}</div></div></section>`).join('');
+  const radar=Array.isArray(e.radar)?e.radar:[];
+  $('s-radar').hidden=!radar.length;
+  $('radar').innerHTML=radar.map(r=>`<li><span class="when">${esc(r.when)}</span><span>${esc(r.what)}</span></li>`).join('');
+  const navs=[hits.length&&['s-hits','Quick hits'],...secs.map(s=>[sid(s),s.name]),radar.length&&['s-radar','On the radar']].filter(Boolean);
+  $('nav').innerHTML=navs.map(([id,n])=>`<button data-go="${esc(id)}">${esc(n)}</button>`).join('');
+  const t=e.updatedAt?new Date(e.updatedAt):null;
+  $('stamp').textContent=t&&!isNaN(t)?`This edition was written ${t.toLocaleString(undefined,{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}.`:'';
+  $('pick').value=e.date;
+}
+
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  const date=okDate(h)&&list.includes(h)?h:list[0];
+  if(date&&date!==cur?.date)show(date);
+}
+
+$('pick').addEventListener('change',ev=>{
+  const d=ev.target.value;
+  if(d===list[0])history.replaceState(null,'',location.pathname);else location.hash=d;
+  show(d);scrollTo({top:0,behavior:'smooth'});
+});
+$('nav').addEventListener('click',ev=>{const b=ev.target.closest('button[data-go]');if(b)document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth',block:'start'})});
+addEventListener('hashchange',route);
+
+(async()=>{
+  try{
+    const idx=await getJSON('data/index.json');
+    list=(Array.isArray(idx.editions)?idx.editions:[]).filter(okDate);
+  }catch(err){status("Today's edition couldn't be loaded. Check your connection and refresh.");return}
+  if(!list.length){status('The first edition lands tomorrow morning by 6 AM Eastern.');return}
+  $('pick').innerHTML=list.map((d,i)=>`<option value="${esc(d)}">${i===0?'Latest · ':''}${esc(shortDate(d))}</option>`).join('');
+  route();
+})();
+
+/* Read aloud with the device's own voice */
+const synth=window.speechSynthesis;
+let speaking=false;
+const setBtn=()=>{$('listenLabel').textContent=speaking?'Stop':'Listen';$('listen').firstElementChild.textContent=speaking?'■':'▶';$('listen').setAttribute('aria-pressed',speaking)};
+function stopSpeech(){if(synth&&speaking){synth.cancel()}speaking=false;setBtn()}
+function pickVoice(){
+  const vs=(synth.getVoices()||[]).filter(v=>/^en(-|_|$)/i.test(v.lang));
+  const score=v=>(/natural|neural|premium|enhanced/i.test(v.name)?4:0)+(/google|samantha|daniel|aria|jenny|guy/i.test(v.name)?2:0)+(v.localService?1:0)+(/en-us/i.test(v.lang)?1:0);
+  return vs.sort((a,b)=>score(b)-score(a))[0]||null;
+}
+function script(e){
+  const out=[`Good morning. Here's your Morning Edition for ${longDate(e.date)}.`];
+  if(e.lead)out.push(`Top story. ${e.lead.title}. ${e.lead.summary||''}`);
+  (e.hits||[]).forEach(h=>out.push(`${h.title} ${h.text||''}`));
+  (e.sections||[]).forEach(s=>(s.items||[]).forEach((i,k)=>out.push(`${k===0?s.name+'. ':''}${i.title}. ${i.summary||''}`)));
+  if((e.radar||[]).length)out.push('Coming up. '+e.radar.map(r=>`${r.when}: ${r.what}`).join('. '));
+  out.push("That's your briefing. Have a great day.");
+  return out.map(t=>t.replace(/\s+/g,' ').trim()).filter(Boolean);
+}
+if(synth&&'SpeechSynthesisUtterance' in window){
+  $('listen').hidden=false;
+  synth.getVoices();
+  $('listen').addEventListener('click',()=>{
+    if(!cur)return;
+    if(speaking){stopSpeech();return}
+    synth.cancel();
+    const voice=pickVoice(),lines=script(cur);
+    speaking=true;setBtn();
+    lines.forEach((t,i)=>{
+      const u=new SpeechSynthesisUtterance(t);
+      if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='en-US';
+      u.rate=1;
+      if(i===lines.length-1){u.onend=()=>{speaking=false;setBtn()}}
+      u.onerror=ev=>{if(ev.error!=='interrupted'&&ev.error!=='canceled'){speaking=false;setBtn()}};
+      synth.speak(u);
+    });
+  });
+}
+}
+</script>
+</body>
+</html>

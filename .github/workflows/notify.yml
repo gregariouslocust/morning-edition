@@ -1,0 +1,24 @@
+name: Send morning alert
+
+on:
+  push:
+    branches: [main]
+    paths: ['data/editions/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Give the site a moment to update
+        run: sleep 90
+      - name: Send the top headlines to ntfy
+        env:
+          NTFY_TOPIC: morning-edition-48099b
+          SITE_URL: https://gregariouslocust.github.io/morning-edition/
+          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+        run: python3 .github/notify.py
