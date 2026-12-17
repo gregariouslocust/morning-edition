@@ -1,51 +1,202 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T05:05:00Z",
+  "updatedAt": "2026-12-17T10:46:00Z",
   "readMinutes": 5,
   "lead": {
     "kicker": "Middle East",
-    "title": "Iran says it is moving to break the US naval blockade",
-    "summary": "Tehran says steps to neutralise the American blockade of its ports are already under way, raising the risk of a direct clash at sea. Washington is betting that economic pressure works better than this year's military campaign; US officials have said Iran's oil revenue could dry up by the end of December if the blockade holds.",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/"
+    "title": "Iran orders forces to target US warships enforcing its blockade",
+    "summary": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said the military has been told to strike US Navy ships that come within an unspecified distance of Iranian vessels, calling it only a first step. No such attack had been reported by Tuesday, and Tehran says it will reopen the Strait of Hormuz only once the blockade and sanctions are lifted.",
+    "source": "Gulf News",
+    "url": "https://gulfnews.com/world/mena/iranian-forces-ordered-to-break-us-blockade-in-first-step-rezaei-1.500784120"
   },
   "hits": [
-    {"title": "Houthi attacks widen.", "text": "A strike on a power plant in southern Saudi Arabia caused a limited outage, and a rights group says attacks in Yemen's Taiz killed or injured 161 civilians in five days.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/"},
-    {"title": "Car ban passes the Senate.", "text": "US senators approved barring vehicles from China, Russia and Iran.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/"},
-    {"title": "Duterte verdict looms.", "text": "Philippine Vice President Sara Duterte faces an impeachment verdict that could end her presidential ambitions.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/"},
-    {"title": "Ebola keeps spreading in Congo.", "text": "Confirmed cases have passed 13,000, with 6,495 deaths, as fighting hampers the response.", "source": "Reuters", "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"},
-    {"title": "A strong El Niño is coming.", "text": "US forecasters expect strong-to-very-strong conditions through January–March; El Niño rains have already caused deadly floods in coastal Ecuador.", "source": "Reuters", "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"}
+    {
+      "title": "Morocco names Israel envoy.",
+      "text": "King Mohammed VI appointed Zineb Bentahila as Morocco's first ambassador to Israel, upgrading ties from a liaison office.",
+      "source": "Africa Center for Strategic Studies",
+      "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-15-2026/"
+    },
+    {
+      "title": "Kenya trims fuel prices.",
+      "text": "Regulator EPRA cut petrol and diesel by 3 shillings a litre and kerosene by 24.63 shillings for the month to January 14.",
+      "source": "CrispNG",
+      "url": "https://crispng.com/africa-evening-wrap-december-15-2026/"
+    },
+    {
+      "title": "Oracle soars on new contracts.",
+      "text": "Oracle shares jumped 9.9% on Tuesday, the best showing in the S&P 500, after it reported $42 billion in new contracts with Google and Meta.",
+      "source": "Honolulu Star-Advertiser (Reuters)",
+      "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/dow-drops-786-points-as-energy-shares-weigh-despite-oracle-rally/"
+    },
+    {
+      "title": "EU clears Tesla driver aid.",
+      "text": "EU member states voted to approve Tesla's Assisted Driving system for rollout across the bloc.",
+      "source": "Techmeme (Bloomberg)",
+      "url": "https://www.techmeme.com/261215/p16"
+    },
+    {
+      "title": "Google unveils Lyria 4.",
+      "text": "Google's new music model produces 48kHz tracks up to five minutes long and is available in Flow Music and the Gemini API.",
+      "source": "Techmeme (Google)",
+      "url": "https://www.techmeme.com/261215/p43"
+    }
   ],
   "sections": [
-    {"id": "world", "name": "World", "items": [
-      {"where": "Miami", "title": "Trump's G20 ends with the divisions on full display", "summary": "Putin joined by video while Zelenskiy wasn't invited, and Western leaders used the two days to put the blame for the war squarely on Moscow. Ukraine, AI and energy security dominated the final session, with little common ground on trade.", "source": "Kyiv Independent", "url": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/"},
-      {"where": "Brussels", "title": "EU leaders clear Ukraine's next step toward membership", "summary": "European leaders agreed Kyiv can advance its accession bid and rallied behind Zelenskiy after his G20 snub.", "source": "Reuters via US News", "url": "https://www.usnews.com/news/world"},
-      {"where": "Baghdad", "title": "Iraq orders three militia brigades to disband", "summary": "Prime Minister al-Zaidi ordered three brigades linked to Kataib Hezbollah to stand down.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/"},
-      {"where": "Israel · catch-up", "title": "Eisenkot settles in as prime minister", "summary": "The former army chief took office after a 58–50 Knesset vote ended Netanyahu's tenure. His minority government is fragile, and Netanyahu, now opposition leader, has vowed to bring it down.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"},
-      {"where": "Serbia", "title": "Factory blast toll reaches 14", "summary": "Explosions at the Prva Iskra explosives plant near Belgrade injured more than 1,700 people and flattened much of the town of Baric, prompting three days of national mourning.", "source": "Kuwait Times / AFP", "url": "https://kuwaittimes.com/article/55515/world/serbia-factory-blast-toll-rises-to-14-as-nation-mourns/"}
-    ]},
-    {"id": "business", "name": "Business & markets", "items": [
-      {"where": "Wall Street", "title": "Stocks bounce back after the Dow erased its 2026 gains", "summary": "Tuesday's slide, driven by hotter-than-expected wholesale inflation and bets on a January Fed rate hike, pushed the Dow below where it started the year. Tech led a rebound on Wednesday.", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"},
-      {"where": "Energy", "title": "Japan's oil bill hits a record in yen", "summary": "November import costs set a new high as the Iran war keeps crude expensive.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/"}
-    ]},
-    {"id": "tech", "name": "Tech & science", "items": [
-      {"where": "Chips", "title": "Apple and Micron strike a US memory-chip deal", "summary": "The $8.5 billion pact to build memory in the US sent Micron up nearly 8% and lifted other chipmakers. Memory has been scarce and expensive all year as AI data centres soak up supply.", "source": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"}
-    ]},
-    {"id": "entertainment", "name": "Entertainment", "items": [
-      {"where": "Box office", "title": "'Dunesday' arrives Thursday night", "summary": "Avengers: Doomsday and Dune: Part Three open head to head, and theaters are bracing for one of the biggest moviegoing weekends ever. Forecasts put Doomsday at $370–400 million domestically and Dune at $85–100 million, with Dune keeping IMAX screens to itself.", "source": "Boxoffice Pro", "url": "https://www.boxofficepro.com/?p=46736"},
-      {"where": "Awards", "title": "Golden Globes race: 'The Odyssey' leads with nine nods", "summary": "Christopher Nolan's epic tops the film field, and 'Beef' leads TV with five. Nikki Glaser hosts again on January 10, and Sylvester Stallone receives the Cecil B. DeMille Award.", "source": "ABC News", "url": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"},
-      {"where": "TV", "title": "Pacino, Burnett and Samuel L. Jackson join Globes special", "summary": "They're among the presenters and guests for a Golden Globes special honoring Melissa McCarthy and Sylvester Stallone.", "source": "Deadline", "url": "https://deadline.com/page/12/"},
-      {"where": "Film", "title": "Tom Holland's Fred Astaire biopic is delayed", "summary": "Sony has pushed back the start of production on the film.", "source": "Deadline", "url": "https://deadline.com/page/2/"}
-    ]},
-    {"id": "sports", "name": "Sports", "items": [
-      {"where": "Soccer · Qatar", "title": "PSG retain the Intercontinental Cup", "summary": "Ferran Torres and late substitute Quentin Ndjantou scored in a 2–0 win over South Africa's Mamelodi Sundowns, who held out until just before half-time.", "source": "ESPN", "url": "https://www.espn.co.uk/espn/story/_/id/50796767/paris-saint-germain-vs-mamelodi-sundowns-psg-win-intercontinental-cup-strong-downs-defence-happened"},
-      {"where": "Cricket · Goa", "title": "Pathirana sets an IPL auction record", "summary": "Mumbai Indians paid Rs 28 crore for the Sri Lankan quick, an all-time auction high, while Kolkata won a bidding war with Bengaluru for Ben Stokes at Rs 14 crore.", "source": "The Federal", "url": "https://thefederal.com/sports/cricket/ipl-2027-auction-full-list-players-sold-266347"}
-    ]}
+    {
+      "id": "world",
+      "name": "World",
+      "items": [
+        {
+          "where": "Russia-Ukraine (catch-up)",
+          "title": "Moscow announces three 48-hour holiday truces",
+          "summary": "Russia's Defense Ministry said it will pause fighting around Christmas, New Year and Orthodox Christmas following a Trump-Putin call, but warned it would respond if Ukraine kept fighting.",
+          "source": "AP via Anchorage Daily News",
+          "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/"
+        },
+        {
+          "where": "UK (catch-up)",
+          "title": "British military chief warns of Russian escalation in 2027",
+          "summary": "Chief of Defence Staff Richard Knighton said Russia is likely to step up both the war and hybrid attacks next year, noting it has fired 120 Zircon missiles at Ukraine in 2026.",
+          "source": "AP via Anchorage Daily News",
+          "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/"
+        },
+        {
+          "where": "Israel (catch-up)",
+          "title": "Lapid takes over foreign ministry in Eisenkot cabinet",
+          "summary": "Under new Prime Minister Gadi Eisenkot, Yair Lapid replaced Gideon Saar as foreign minister on Sunday, with Avigdor Liberman at defence. Israeli fire killed seven people in Gaza the same day, according to emergency services.",
+          "source": "Le Temps",
+          "url": "https://www.letemps.ch/en/world/live-middle-east-as-the-eisenkot-government-softens-its-tone-israeli-fire-continues-in-gaza"
+        },
+        {
+          "where": "Senegal",
+          "title": "Faye enacts 2027 budget by decree",
+          "summary": "President Bassirou Diomaye Faye put the budget into force after lawmakers rejected the finance bill, a step linked to a roughly $2.2 billion IMF programme still awaiting board approval.",
+          "source": "CrispNG",
+          "url": "https://crispng.com/africa-evening-wrap-december-15-2026/"
+        },
+        {
+          "where": "Sudan",
+          "title": "Army says drone strikes hit Darfur camp",
+          "summary": "Sudanese officials said army drone strikes killed at least 160 fighters at a camp in Darfur; the toll has not been independently verified.",
+          "source": "CrispNG (AP)",
+          "url": "https://crispng.com/africa-evening-wrap-december-15-2026/"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business & markets",
+      "items": [
+        {
+          "where": "Wall Street (catch-up)",
+          "title": "Dow turns negative for 2026 in broad sell-off",
+          "summary": "Tuesday's session saw the Dow drop 786 points, or 1.62%, to 47,713.51 for a fifth straight loss, while the S&P 500 fell 1.30% to 6,893.46 and the Nasdaq 0.87% to 23,106.43 as all 11 sectors declined.",
+          "source": "Honolulu Star-Advertiser (Reuters)",
+          "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/dow-drops-786-points-as-energy-shares-weigh-despite-oracle-rally/"
+        },
+        {
+          "where": "Federal Reserve (catch-up)",
+          "title": "Traders lift bets on a January rate hike",
+          "summary": "Futures pricing showed 82.7% odds of a January hike of at least 25 basis points, up from about 67% a week earlier, and New York Fed chief John Williams said higher borrowing costs will likely be needed next year.",
+          "source": "Honolulu Star-Advertiser (Reuters)",
+          "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/dow-drops-786-points-as-energy-shares-weigh-despite-oracle-rally/"
+        },
+        {
+          "where": "Commodities (catch-up)",
+          "title": "Oil slips while gold climbs",
+          "summary": "January WTI crude fell 1.8% to settle at $76.16 a barrel on Tuesday, while gold futures gained 1.4% to $3,742.10 an ounce.",
+          "source": "Finviz (Schaeffer's)",
+          "url": "https://finviz.com/news/433929/stocks-stumble-again-as-dow-nasdaq-turn-red-for-2026"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & science",
+      "items": [
+        {
+          "where": "AI",
+          "title": "AI firms expose Russian recruiting operation",
+          "summary": "Anthropic, OpenAI and Meta jointly disclosed a Russian operation that used AI tools to lure young men in Africa and elsewhere into fighting in Ukraine.",
+          "source": "Techmeme (NYT, Reuters)",
+          "url": "https://www.techmeme.com/261215/p43"
+        },
+        {
+          "where": "Washington",
+          "title": "OpenAI leaders pitch a federal AI agency",
+          "summary": "Sam Altman and Greg Brockman lobbied Congress and the administration on Tuesday for a new US agency to oversee AI, plus an international counterpart.",
+          "source": "Techmeme (Axios)",
+          "url": "https://www.techmeme.com/261215/p16"
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "items": [
+        {
+          "where": "Box office",
+          "title": "Avengers: Doomsday tracks for a record debut",
+          "summary": "Boxoffice Pro forecasts a domestic opening of $370 million to $400 million, which would beat the $360 million record Spider-Man: Brand New Day set this summer.",
+          "source": "Boxoffice Pro",
+          "url": "https://www.boxofficepro.com/long-range-forecast-avengers-doomsday-locks-in-on-highest-all-time-domestic-debut/"
+        },
+        {
+          "where": "Box office",
+          "title": "Dune: Part Three claims the IMAX screens",
+          "summary": "Warner Bros.' sequel is forecast to open at $85 million to $100 million with an exclusive three-week IMAX run; the year's domestic total stood at about $9.23 billion as of Dec. 7.",
+          "source": "Latin Times",
+          "url": "https://www.latintimes.com/avengers-doomsday-dune-part-three-box-office-clash-602659"
+        },
+        {
+          "where": "UK & Ireland",
+          "title": "British forecast for Doomsday raised sharply",
+          "summary": "Pearl & Dean now expects a £35 million to £40 million opening including previews, just shy of Endgame's £43.4 million record, and a total of up to £105 million.",
+          "source": "Boxoffice Pro",
+          "url": "https://www.boxofficepro.com/u-k-and-ireland-forecast-avengers-doomsday-poised-to-unseat-spider-man-brand-new-day-as-third-highest-grossing-film-of-all-time/"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "items": [
+        {
+          "where": "Carabao Cup",
+          "title": "Liverpool beat Bournemouth 4-2 in quarterfinal",
+          "summary": "Liverpool scored four to see off Bournemouth on Wednesday and move into the League Cup semifinals.",
+          "source": "Football Web Pages",
+          "url": "https://www.footballwebpages.co.uk/efl-cup/20261216"
+        },
+        {
+          "where": "Carabao Cup",
+          "title": "Crystal Palace edge Sunderland 1-0",
+          "summary": "Palace won Wednesday's other quarterfinal by a single goal to reach the last four.",
+          "source": "Football Web Pages",
+          "url": "https://www.footballwebpages.co.uk/efl-cup/20261216"
+        },
+        {
+          "where": "NBA (catch-up)",
+          "title": "Wembanyama's 46 points lift Spurs past Clippers",
+          "summary": "Victor Wembanyama added 15 rebounds and eight assists as San Antonio erased a 24-point deficit to win 111-106 in overtime on Sunday.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/starting-5-december-14-2026"
+        }
+      ]
+    }
   ],
   "radar": [
-    {"when": "Thu, Dec 17 (night)", "what": "Avengers: Doomsday and Dune: Part Three begin showings; official opening Friday."},
-    {"when": "Fri, Dec 25", "what": "Christmas Day releases: Werwulf, The Angry Birds Movie 3, Jumanji: Open World and Mr. Irrelevant."},
-    {"when": "Sun, Jan 10", "what": "Golden Globes on CBS and Paramount+. The US–China tariff truce also expires that day."},
-    {"when": "January", "what": "Next Fed decision, with markets weighing the chance of a rate hike."}
+    {
+      "when": "Thu, Dec 17",
+      "what": "Micron reports quarterly results."
+    },
+    {
+      "when": "Fri, Dec 18",
+      "what": "Avengers: Doomsday and Dune: Part Three open in North American theaters on the same day."
+    },
+    {
+      "when": "Fri, Dec 25",
+      "what": "Jumanji: Open World and Werwulf lead the Christmas Day wide releases."
+    }
   ]
 }
