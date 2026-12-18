@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T10:48:36Z",
+  "readMinutes": 5,
+  "lead": {
+    "kicker": "Middle East",
+    "title": "Israeli shell kills two UN peacekeepers in southern Syria",
+    "summary": "An Israeli artillery round struck a UN facility near Mount Hermon, killing two Nepalese peacekeepers and wounding about a dozen people, according to the Israeli military's own account. UN chief Antonio Guterres voiced deep sorrow over the deaths.",
+    "source": "Boston Globe (AP)",
+    "url": "https://www.bostonglobe.com/2026/12/16/nation/israel-artillery-un-mideast/"
+  },
+  "hits": [
+    {
+      "title": "Riyadh targeted by Houthis.",
+      "text": "Saudi Arabia said it shot down a Houthi cruise missile fired toward its capital.",
+      "source": "Boston Globe (AP)",
+      "url": "https://www.bostonglobe.com/2026/12/16/nation/israel-artillery-un-mideast/"
+    },
+    {
+      "title": "Cuba to free prisoners.",
+      "text": "Havana plans to pardon 709 prisoners ahead of Christmas.",
+      "source": "Drop Site News (citing Reuters)",
+      "url": "https://dropsitenews.com/p/border-patrol-agent-charged-murder-alex-pretti-gaza-dialysis-shortage-journalists-detained"
+    },
+    {
+      "title": "Journalist jailings climb.",
+      "text": "The Committee to Protect Journalists counted at least 341 reporters behind bars in 2026.",
+      "source": "Drop Site News (citing CPJ)",
+      "url": "https://dropsitenews.com/p/border-patrol-agent-charged-murder-alex-pretti-gaza-dialysis-shortage-journalists-detained"
+    },
+    {
+      "title": "Nigeria's Lassa fever toll.",
+      "text": "Health authorities have recorded 1,266 confirmed Lassa fever cases and 283 deaths so far this year.",
+      "source": "allAfrica",
+      "url": "https://allafrica.com/stories/202612160166.html"
+    },
+    {
+      "title": "Hippo deaths not anthrax.",
+      "text": "Zimbabwe ruled out anthrax as the cause of death for 12 hippos in Mbire District.",
+      "source": "allAfrica",
+      "url": "https://allafrica.com/stories/202612160166.html"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "items": [
+        {
+          "where": "Strait of Hormuz",
+          "title": "Iran says it seized a third US drone boat",
+          "summary": "Iran's Revolutionary Guards claimed the capture of another unmanned US vessel in Hormuz, the third such seizure they have announced.",
+          "source": "Drop Site News",
+          "url": "https://dropsitenews.com/p/border-patrol-agent-charged-murder-alex-pretti-gaza-dialysis-shortage-journalists-detained"
+        },
+        {
+          "where": "Ukraine",
+          "title": "Zelenskyy open to stepping down if war ends",
+          "summary": "Ukraine's president told Reuters he would leave office if Russia brings the war to an end.",
+          "source": "Drop Site News (citing Reuters)",
+          "url": "https://dropsitenews.com/p/border-patrol-agent-charged-murder-alex-pretti-gaza-dialysis-shortage-journalists-detained"
+        },
+        {
+          "where": "Uganda",
+          "title": "Opposition leader Muntu arrested",
+          "summary": "Retired Maj-Gen Gregory Mugisha Muntu, 68, who leads the Alliance for National Transformation, was detained and faces a court-martial. Defence chief Gen Muhoozi Kainerugaba said he would seek the death penalty.",
+          "source": "allAfrica",
+          "url": "https://allafrica.com/stories/202612160166.html"
+        },
+        {
+          "where": "South Africa",
+          "title": "Top court closes consent-belief defence",
+          "summary": "The Constitutional Court ruled that an accused person cannot avoid a rape conviction by claiming they believed the victim consented, and gave Parliament two years to amend the law.",
+          "source": "allAfrica",
+          "url": "https://allafrica.com/stories/202612160166.html"
+        },
+        {
+          "where": "Haiti",
+          "title": "Report puts Haiti operation deaths near 300",
+          "summary": "AP reported that Salvadoran and allied forces killed at least 297 people in Haiti between December 2 and 10.",
+          "source": "Drop Site News (citing AP)",
+          "url": "https://dropsitenews.com/p/border-patrol-agent-charged-murder-alex-pretti-gaza-dialysis-shortage-journalists-detained"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business & markets",
+      "items": [
+        {
+          "where": "Wall Street (catch-up)",
+          "title": "Stocks post their best day since Thanksgiving",
+          "summary": "In Wednesday's session the S&P 500 rose 1.2% to 6,974.08, the Nasdaq gained 1.5% and the Dow added 0.4%, led by Micron, Nvidia and other AI names while airlines slid on higher oil. A reliable wrap of Thursday's session was not available at press time.",
+          "source": "La Nacion (AFP)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/"
+        },
+        {
+          "where": "Taiwan and Japan",
+          "title": "Taipei and Tokyo sign economic framework",
+          "summary": "Taiwan said it signed an economic framework agreement with Japan covering five areas, including trade facilitation, economic resilience and disaster risk management, through the bodies that handle their unofficial ties.",
+          "source": "The Standard (Reuters)",
+          "url": "https://www.thestandard.com.hk/china/article/351597/"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & science",
+      "items": [
+        {
+          "where": "Defense AI",
+          "title": "Pentagon seeks about $50 billion for military AI",
+          "summary": "The Washington Post reported that the Defense Department is asking for roughly $50 billion to fund artificial intelligence for the military.",
+          "source": "Drop Site News (citing Washington Post)",
+          "url": "https://dropsitenews.com/p/border-patrol-agent-charged-murder-alex-pretti-gaza-dialysis-shortage-journalists-detained"
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "items": [
+        {
+          "where": "Box office",
+          "title": "Avengers: Doomsday opens with a $400M-plus forecast",
+          "summary": "Box Office Pro firmed its domestic opening projection for Marvel's film to $400 million to $425 million, which would make it the first movie to open above $400 million in North America.",
+          "source": "Box Office Pro",
+          "url": "https://www.boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/"
+        },
+        {
+          "where": "Box office",
+          "title": "Dune: Part Three arrives the same weekend",
+          "summary": "Warner Bros.' sequel is projected to open with $80 million to $100 million domestically, with Box Office Pro's central estimate at $80 million to $90 million.",
+          "source": "Box Office Pro",
+          "url": "https://www.boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/"
+        },
+        {
+          "where": "Box office",
+          "title": "Overall weekend record in sight",
+          "summary": "The best domestic weekend on record is $437 million, set July 31 to August 2 this year when Spider-Man: Brand New Day opened, a mark this weekend's combined slate is positioned to challenge.",
+          "source": "Box Office Pro",
+          "url": "https://www.boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "items": [
+        {
+          "where": "NBA (catch-up)",
+          "title": "Coward's 44 outduels Curry's 40",
+          "summary": "Cedric Coward scored 44 points as Memphis beat Golden State 135-129 on Monday, overcoming 40 from Stephen Curry.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/starting-5-december-15-2026"
+        },
+        {
+          "where": "NBA (catch-up)",
+          "title": "Randle buzzer-beater sinks Detroit",
+          "summary": "Julius Randle hit the winning shot at the horn and finished with 25 points and 11 rebounds as Brooklyn edged the Pistons 108-106 on Monday.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/starting-5-december-15-2026"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "when": "Wed, Dec 23",
+      "what": "Russia's first announced holiday ceasefire window begins at 11:01 pm Kyiv time and runs through Christmas Day."
+    },
+    {
+      "when": "Wed, Dec 30",
+      "what": "The second Russian truce window opens, lasting until January 1."
+    },
+    {
+      "when": "Tue, Jan 5",
+      "what": "The third Russian truce window starts, covering Orthodox Christmas through January 7."
+    }
+  ]
+}
