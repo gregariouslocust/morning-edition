@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T10:45:00Z",
+  "readMinutes": 5,
+  "lead": {
+    "kicker": "Ukraine",
+    "title": "Zelenskyy pushes to stretch holiday truces into a lasting pause",
+    "summary": "Ukraine wants the Christmas and New Year ceasefires Russia has agreed to extended beyond January 8, President Volodymyr Zelenskyy told reporters on Friday, framing it as a way to keep the war from restarting. Moscow has agreed to halt fighting and long-range strikes on Dec 24–25, Dec 31–Jan 1 and Jan 5–7, but it has repeatedly rejected a full ceasefire and has not said whether it would accept a longer one.",
+    "source": "Kyiv Independent",
+    "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+  },
+  "hits": [
+    {
+      "title": "Tanker sinks off Djibouti.",
+      "text": "The Saudi-linked tanker Lilac went down after being struck off Djibouti; 19 of its 26 crew were rescued and seven remain missing.",
+      "source": "AP via CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/17/israel-advances-approval-for-more-settler-homes-in-the-west-bank-and-other-mideast-news/"
+    },
+    {
+      "title": "More West Bank settler homes.",
+      "text": "Israel's Defence Ministry advanced plans for more than 3,000 settler homes in the occupied West Bank, even as the defence minister ordered illegal outposts cleared.",
+      "source": "AP via CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/17/israel-advances-approval-for-more-settler-homes-in-the-west-bank-and-other-mideast-news/"
+    },
+    {
+      "title": "Yemen's toll in one week.",
+      "text": "The WHO counted 112 people killed and 727 injured in Yemen between Dec 9 and Dec 14, with most of the casualties in Taiz.",
+      "source": "AP via CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/17/israel-advances-approval-for-more-settler-homes-in-the-west-bank-and-other-mideast-news/"
+    },
+    {
+      "title": "Doomsday's global launch.",
+      "text": "Avengers: Doomsday took in $243.4 million across its first 21 overseas markets, led by $53.4 million in China.",
+      "source": "Boxoffice Pro",
+      "url": "https://www.boxofficepro.com/avengers-doomsday-stays-on-pace-for-historic-opening-weekend-after-setting-domestic-preview-record/"
+    },
+    {
+      "title": "Protest arrests in Jerusalem.",
+      "text": "Police detained at least five people during anti-government protests in Jerusalem.",
+      "source": "AP via CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/17/israel-advances-approval-for-more-settler-homes-in-the-west-bank-and-other-mideast-news/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "name": "World",
+      "items": [
+        {
+          "where": "Ukraine",
+          "title": "Kyiv eyes new Abu Dhabi talks after New Year",
+          "summary": "Zelenskyy said a fresh round of US-Russia-Ukraine talks in Abu Dhabi could happen after the holidays, provided Washington first takes the proposal to Moscow. He accused Vladimir Putin of stalling every chance for a meeting.",
+          "source": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93411"
+        },
+        {
+          "where": "Gulf",
+          "title": "Iran hits at least eight tankers in a day",
+          "summary": "Maritime security sources said at least eight tankers, six of them carrying crude, were struck within 24 hours near Basra, off Fujairah and in the Strait of Hormuz, the most in a single day since the war with Iran began in February. Crews near Basra were evacuated with no deaths reported.",
+          "source": "Reuters via gCaptain",
+          "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+        },
+        {
+          "where": "Philippines · catch-up",
+          "title": "Senate convicts and removes VP Sara Duterte",
+          "summary": "Fifteen of 20 senator-judges found Vice President Sara Duterte guilty of amassing unexplained wealth, removing her from office and barring her from public office for life. She denies wrongdoing and calls the case political persecution.",
+          "source": "Honolulu Star-Advertiser",
+          "url": "https://www.staradvertiser.com/2026/12/17/breaking-news/philippine-senate-convicts-sara-duterte-in-impeachment-trial/"
+        },
+        {
+          "where": "Nigeria · catch-up",
+          "title": "Grid collapse follows a $400 million power loan",
+          "summary": "Nigeria's national grid collapsed on Dec 16 after key transmission lines tripped, sending generation from about 2,830 MW to near zero within an hour. The failure came a day after the African Development Bank approved $400 million to connect about 7.5 million people to electricity.",
+          "source": "The Energy Year",
+          "url": "https://theenergyyear.com/news/nigerias-grid-collapses-a-day-after-afdb-approves-400-million-electrification-loan/"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business & markets",
+      "items": [
+        {
+          "where": "Wall Street",
+          "title": "Stocks extend rally into the weekend",
+          "summary": "The S&P 500 rose 1.5% on Friday to 7,301.33, the Dow added 1.2% and the Nasdaq gained 1.9%, capping the S&P's best three-day run since April 2025. For the week, the S&P climbed 3.3% and the Nasdaq 5.5%.",
+          "source": "AP",
+          "url": "https://mymotherlode.com/news/national/11401032/how-major-us-stock-indexes-fared-friday-12-18-2026.html"
+        },
+        {
+          "where": "Tokyo",
+          "title": "Bank of Japan lifts rates to highest since 1995",
+          "summary": "The BoJ raised its policy rate to 1.5% on a 7-2 vote, its third hike of 2026, and signalled more increases in 2027.",
+          "source": "Trading Economics",
+          "url": "https://tradingeconomics.com/japan/interest-rate/news/511284"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & science",
+      "items": [
+        {
+          "where": "AI · catch-up",
+          "title": "Anthropic joins the Nasdaq-100 on Monday",
+          "summary": "Nasdaq said the AI developer enters the Nasdaq-100 before the open on Dec 21, becoming the first pure-play AI company in the benchmark after a bumpy run since its IPO. General Motors, Hilton, Kimberly-Clark and Medline are also being added, while CoreWeave, DexCom and others drop out.",
+          "source": "Business Today",
+          "url": "https://www.businesstoday.com.my/2026/12/12/anthropic-to-join-tech-heavyweights-nasdaq-100-index-on-dec-21/"
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "items": [
+        {
+          "where": "Box office",
+          "title": "Avengers: Doomsday sets a preview record",
+          "summary": "Marvel's latest earned $75 million from Thursday previews, the biggest on record, edging past Spider-Man: Brand New Day's $72 million. Boxoffice Pro trimmed its opening-weekend forecast to $370 million–$400 million, citing softer demand later in the weekend.",
+          "source": "Boxoffice Pro",
+          "url": "https://www.boxofficepro.com/avengers-doomsday-stays-on-pace-for-historic-opening-weekend-after-setting-domestic-preview-record/"
+        },
+        {
+          "where": "Streaming",
+          "title": "Cliff Booth and Emily in Paris land Christmas week",
+          "summary": "Netflix drops The Further Mis-Adventures of Cliff Booth on Dec 23 and the sixth season of Emily in Paris on Dec 24.",
+          "source": "TheWrap",
+          "url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-streaming-services-december-2026/"
+        },
+        {
+          "where": "TV",
+          "title": "Tulsa King wraps its fourth season",
+          "summary": "Paramount+ released the Season 4 finale of Tulsa King on Dec 18, the same day Netflix added the documentary KISS: End of the Road.",
+          "source": "TheWrap",
+          "url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-streaming-services-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "items": [
+        {
+          "where": "NBA · catch-up",
+          "title": "Doncic's 42 edges Lakers past Minnesota",
+          "summary": "Luka Doncic scored 42 and Austin Reaves added 35 with 10 rebounds as Los Angeles held off the Timberwolves 121-118 on Wednesday.",
+          "source": "Eurohoops",
+          "url": "https://www.eurohoops.net/en/nba-news/2051237/nba-roundup-doncic-nets-42-on-a-busy-night-wembys-eight-blocks-lift-the-spurs/"
+        },
+        {
+          "where": "Premier League",
+          "title": "Arsenal host Manchester United on Saturday",
+          "summary": "The weekend's marquee fixture headlines a Saturday card that also includes Brighton v Ipswich, Nottingham Forest v Everton and Sunderland v Crystal Palace, with Chelsea v Aston Villa on Sunday.",
+          "source": "Goal",
+          "url": "https://www.goal.com/en/competition/premier-league/fixtures-results/2kwbbcootiqqgmrzs6o5inle5"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {"when": "Tue, Dec 22", "what": "Israeli leader Gadi Eisenkot is due to meet President Trump at Mar-a-Lago."},
+    {"when": "Thu, Dec 24", "what": "Russia's first agreed holiday pause in fighting and long-range strikes covers Dec 24–25."},
+    {"when": "Fri, Dec 25", "what": "HBO's Harry Potter series is listed to premiere on HBO Max, and Netflix streams the NFL's Christmas games."},
+    {"when": "Thu, Dec 31", "what": "The second holiday truce window runs from Dec 31 through Jan 1."}
+  ]
+}
